@@ -1,14 +1,14 @@
 # Data Dictionary: USM Portfolio Verification Artifacts (v1.1.0)
 
-This repository publishes machine-readable, tamper-evident verification records covering all **350** primary University of Southern Maine (USM) accessibility remediation packages (**6,276** total source pages). All data files use UTF-8 without BOM and contain zero em-dashes.
+This repository publishes machine-readable, tamper-evident verification records covering all **358** primary University of Southern Maine (USM) accessibility remediation packages (**6,669** total source pages). All data files use UTF-8 without BOM and contain zero em-dashes.
 
 ## Primary Files
-- `usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`: Flat RFC-4180 CSV ledger (350 data rows, 32 columns).
-- `usm-portfolio-2026-12/usm_portfolio_manifest.json`: Structured JSON manifest (`schemaVersion: "1.1.0"`) containing portfolio totals, per-showcase rollups, the 11-document `-Accessible` filename baseline audit (416 -> 0 failed checks, 308,954 passed), and all 350 document objects.
+- `usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`: Flat RFC-4180 CSV ledger (358 data rows, 32 columns).
+- `usm-portfolio-2026-12/usm_portfolio_manifest.json`: Structured JSON manifest (`schemaVersion: "1.1.0"`) containing portfolio totals, per-showcase rollups, the 11-document `-Accessible` filename baseline audit (416 -> 0 failed checks, 308,954 passed), and all 358 document objects.
 - `usm-portfolio-2026-12/USM_Portfolio_Executive_Summary.pdf`: Two-page tagged PDF/UA-2 executive summary for email attachment (veraPDF 1.30.2: compliant, 0 failed checks, 24,077 passed checks).
-- `usm-portfolio-2026-12/verapdf_batch_certificate.json`: Single-run fresh veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) verification certificate covering all 350 rebuilt PDFs (350/350 compliant, 0 failed checks, 604,450 passed rules, 17,799,917 passed checks).
-- `usm-portfolio-2026-12/all_documents_index.html`: Zero-JavaScript complete 350-document master directory with priority slices (`11 -Accessible`, `28 Structured Reference Editions`, `9 scanned/visual transcriptions`).
-- `usm-portfolio-2026-12/SHA256SUMS.txt`: Standard `sha256sum -c` manifest containing **700** SHA-256 digests (350 remediated PDF/UA-2 rebuilds + 350 primary accessible HTML files).
+- `usm-portfolio-2026-12/verapdf_batch_certificate.json`: Single-run fresh veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) verification certificate covering all 358 rebuilt PDFs (358/358 compliant, 0 failed checks, 618,266 passed rules, 23,070,899 passed checks).
+- `usm-portfolio-2026-12/all_documents_index.html`: Zero-JavaScript complete 358-document master directory with priority slices (`11 -Accessible`, `31 Structured Reference Editions`, `9 scanned/visual transcriptions`).
+- `usm-portfolio-2026-12/SHA256SUMS.txt`: Standard `sha256sum -c` manifest containing **716** SHA-256 digests (358 remediated PDF/UA-2 rebuilds + 358 primary accessible HTML files).
 - `usm-portfolio-2026-12/executive_analytics.html`: Print-ready zero-JavaScript brief with pure-CSS bar charts, top 12 logged ISO 14289-2 (PDF/UA-2) failure clauses, 11/11 `-Accessible` audit table, and printable human assistive-technology sign-off checklist.
 
 ## CSV Column Definitions (`usm_portfolio_audit_ledger.csv`)
@@ -26,8 +26,8 @@ This repository publishes machine-readable, tamper-evident verification records 
 | `baselineFailedChecks` | integer | Failed ISO 14289-2 (PDF/UA-2) checks reported by local veraPDF 1.30.2 on the original PDF. |
 | `baselineFailedRules` | integer | Count of distinct PDF/UA-2 rules failed on the original PDF. |
 | `rebuildCompliant` | boolean | `true` if the unsigned AlloFlow PDF/UA-2 rebuild passed veraPDF 1.30.2 `--flavour ua2`. |
-| `rebuildFailedChecks` | integer | Failed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (0 across all 350 docs). |
-| `rebuildPassedChecks` | integer | Passed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (ground-truth synced; sum = 17,799,917). |
+| `rebuildFailedChecks` | integer | Failed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (0 across all 358 docs). |
+| `rebuildPassedChecks` | integer | Passed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (ground-truth synced; sum = 23,070,899). |
 | `mathMlAfCount` | integer | Embedded ISO 14289-2 MathML `/Formula /AF` streams (sum = 1,242). |
 | `htmlMathCount` | integer | Inline `<math>` elements in the primary accessible HTML (sum = 1,242). |
 | `nemethBlocks` | integer | Nemeth Braille math expressions (`_% ... _:`) verified in the `.brf` file (sum = 1,259; includes 17 companion expressions). |
