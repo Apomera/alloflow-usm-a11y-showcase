@@ -70,6 +70,12 @@
   .audio-wrap { margin-top: 4px; }
   .audio-label { display: block; font-size: 0.78rem; font-weight: 600; color: #334155; margin-bottom: 4px; }
   audio { width: 100%; max-width: 100%; height: 36px; display: block; }
+  .table-wrap { overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; margin-top: 10px; }
+  table.audit-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  table.audit-table caption { text-align: left; font-weight: 700; color: #0b2545; padding: 10px 12px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; }
+  table.audit-table th, table.audit-table td { border-bottom: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+  table.audit-table thead th { background: #f8fafc; color: #0b2545; font-weight: 700; }
+  table.audit-table tbody tr:last-child td, table.audit-table tbody tr:last-child th { border-bottom: 0; font-weight: 700; background: #f0fdf4; color: #14532d; }
   .callout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; margin-top: 12px; }
   .callout-card { background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #166534; border-radius: 8px; padding: 14px 16px; }
   .callout-card h3 { font-size: 1rem; margin: 0 0 6px; }
@@ -100,9 +106,9 @@
 
 <nav class="kit-bar" aria-label="USM Accessibility Showcases">
   <div class="inner">
-      <a href="../usm-portfolio-2026-12/index.html">USM Executive Hub (330 Docs)</a>
+      <a href="../usm-portfolio-2026-12/index.html">USM Executive Hub (350 Docs)</a>
       <a href="../usm-aiir-2026-12/index.html">AIIR Lab &amp; CS/STEM (59 Docs)</a>
-      <a href="../usm-cutler-2026-12/index.html">Catherine Cutler Institute (60 Docs)</a>
+      <a href="../usm-cutler-2026-12/index.html">Catherine Cutler Institute (80 Docs)</a>
       <a href="../usm-operations-2026-12/index.html" aria-current="page">Public Operations &amp; Transfer (211 Docs)</a>
   </div>
 </nav>
@@ -148,6 +154,36 @@
     <div class="kpi">
       <div class="kpi-val">163 Spotlight Exports</div>
       <div class="kpi-lbl">Word, EPUB 3, Markdown, Braille .brf, and 4h 50m Piper TTS MP3 (31 players) across 33 flagship operational, safety, campus map, housing &amp; school documents</div>
+    </div>
+  </div>
+
+  <div id="accessible-audit-callout" class="notice">
+    <strong>Empirical Baseline Audit: <code>-Accessible</code> Filenames vs. Machine-Verified PDF/UA-2 (10/10 Failed &rarr; 0):</strong> Across this 211-document operational corpus, ten publicly hosted source PDFs explicitly carry <code>accessible</code> or <code>Accessible</code> in their filenames. Independent local veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) validation found <strong>10 of 10 failed baseline checks (376 total failures &rarr; 0 after clean rebuild)</strong>. Older files may have targeted legacy PDF/UA-1 or Acrobat checker heuristics rather than modern ISO 14289-2; this empirical finding illustrates why automated PDF/UA-2 verification plus human assistive-technology review is essential. Download the full 350-doc machine-readable dataset: <a href="../usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv">Audit Ledger (CSV)</a> | <a href="../usm-portfolio-2026-12/usm_portfolio_manifest.json">Portfolio Manifest (JSON)</a>.
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Empirical baseline audit of 10 PDFs with Accessible in filename">
+      <table class="audit-table">
+        <caption>All 10 source PDFs containing "accessible" in their public filename (veraPDF 1.30.2 ISO 14289-2 PDF/UA-2)</caption>
+        <thead>
+          <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Public Source Filename</th>
+            <th scope="col">Baseline UA-2 Failed (Rules)</th>
+            <th scope="col">Rebuild UA-2 Failed / Passed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><code>usm_ops_05</code></th><td><code>partners-accessible-presentations013025-1.pdf</code></td><td>41 (6 rules)</td><td>0 / 26,323</td></tr>
+          <tr><th scope="row"><code>usm_ops_06</code></th><td><code>Campus-Map-2024_Accessible_Portland.pdf</code></td><td>8 (3 rules)</td><td>0 / 38,764</td></tr>
+          <tr><th scope="row"><code>usm_ops_07</code></th><td><code>Campus-Map-2024_Accessible_Gorham.pdf</code></td><td>8 (3 rules)</td><td>0 / 46,595</td></tr>
+          <tr><th scope="row"><code>usm_ops_08</code></th><td><code>Campus-Map-2024_Accessible_LAC.pdf</code></td><td>4 (3 rules)</td><td>0 / 27,896</td></tr>
+          <tr><th scope="row"><code>usm_ops_139</code></th><td><code>USM-Economic-contribution-study_103125_accessible-Updated-9_10_26.pdf</code></td><td>139 (9 rules)</td><td>0 / 97,098</td></tr>
+          <tr><th scope="row"><code>usm_ops_182</code></th><td><code>FINAL-UMS-Student-Activation-and-Mobilization-Policy-11_01_2019-Accessible.pdf</code></td><td>17 (8 rules)</td><td>0 / 11,466</td></tr>
+          <tr><th scope="row"><code>usm_ops_195</code></th><td><code>OCR-2357428-v1-Alt_WAC_RA_-_UMaine_Syst_01-17-2245-Accessible.pdf</code></td><td>7 (5 rules)</td><td>0 / 9,616</td></tr>
+          <tr><th scope="row"><code>usm_ops_198</code></th><td><code>216-Opportunity-Maine-2025-Accessible-signed.pdf</code></td><td>26 (11 rules)</td><td>0 / 8,893</td></tr>
+          <tr><th scope="row"><code>usm_ops_200</code></th><td><code>216-Opportunity-Maine-2023-Accessible.pdf</code></td><td>26 (11 rules)</td><td>0 / 8,857</td></tr>
+          <tr><th scope="row"><code>usm_ops_209</code></th><td><code>PATFA_Availablilty_Form_Fillable_Accessible2_June_2022-1.pdf</code></td><td>100 (10 rules)</td><td>0 / 11,390</td></tr>
+          <tr><th scope="row">Total (10/10)</th><td>10 publicly posted <code>-Accessible</code> PDFs</td><td>376 &rarr; 0 Failed</td><td>0 / 286,898 Passed</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 
