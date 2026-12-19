@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-19T14:09:32.897Z",
+  "generatedAt": "2026-12-19T14:33:03.131Z",
   "generator": "AlloFlow USM Portfolio Verification Ledger (AGPL-3.0)",
   "disclaimer": "All PDF/UA-2 rebuilds are unsigned working drafts held for human assistive-technology review. Machine checks verify machine-checkable structure only and do not constitute formal legal conformance certification.",
   "integrityNotes": {
@@ -16,7 +16,7 @@
     "pages": 6276,
     "baselineFailedChecks": 445504,
     "rebuildFailedChecks": 0,
-    "rebuildPassedChecks": 17798703,
+    "rebuildPassedChecks": 17799917,
     "mathMlAfCount": 1242,
     "htmlMathCount": 1242,
     "nemethBlocks": 1259,
@@ -36,7 +36,7 @@
         "pages": 1887,
         "baselineFailedChecks": 124533,
         "rebuildFailedChecks": 0,
-        "rebuildPassedChecks": 3821489,
+        "rebuildPassedChecks": 3822682,
         "mathMlAfCount": 1184,
         "htmlMathCount": 1184,
         "nemethBlocks": 1201,
@@ -51,7 +51,7 @@
         "pages": 2015,
         "baselineFailedChecks": 190449,
         "rebuildFailedChecks": 0,
-        "rebuildPassedChecks": 7022311,
+        "rebuildPassedChecks": 7022316,
         "mathMlAfCount": 37,
         "htmlMathCount": 37,
         "nemethBlocks": 37,
@@ -66,7 +66,7 @@
         "pages": 2374,
         "baselineFailedChecks": 130522,
         "rebuildFailedChecks": 0,
-        "rebuildPassedChecks": 6954903,
+        "rebuildPassedChecks": 6954919,
         "mathMlAfCount": 21,
         "htmlMathCount": 21,
         "nemethBlocks": 21,
@@ -99,7 +99,7 @@
       "baselineFailedChecks": 8,
       "baselineFailedRules": 3,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 38764
+      "rebuildPassedChecks": 38774
     },
     {
       "id": "usm_ops_07",
@@ -469,7 +469,7 @@
       "baselinePassedChecks": 0,
       "rebuildCompliant": true,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 107161,
+      "rebuildPassedChecks": 107201,
       "mathMlAfCount": 43,
       "htmlMathCount": 43,
       "nemethBlocks": 60,
@@ -511,7 +511,7 @@
       "baselinePassedChecks": 0,
       "rebuildCompliant": true,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 341044,
+      "rebuildPassedChecks": 342197,
       "mathMlAfCount": 128,
       "htmlMathCount": 128,
       "nemethBlocks": 128,
@@ -2695,7 +2695,7 @@
       "baselinePassedChecks": 186516,
       "rebuildCompliant": true,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 76743,
+      "rebuildPassedChecks": 76748,
       "mathMlAfCount": 0,
       "htmlMathCount": 0,
       "nemethBlocks": 0,
@@ -6282,7 +6282,7 @@
       "baselinePassedChecks": 26748,
       "rebuildCompliant": true,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 38764,
+      "rebuildPassedChecks": 38774,
       "mathMlAfCount": 0,
       "htmlMathCount": 0,
       "nemethBlocks": 0,
@@ -6789,7 +6789,7 @@
       "baselinePassedChecks": 15030,
       "rebuildCompliant": true,
       "rebuildFailedChecks": 0,
-      "rebuildPassedChecks": 27018,
+      "rebuildPassedChecks": 27024,
       "mathMlAfCount": 0,
       "htmlMathCount": 0,
       "nemethBlocks": 0,
@@ -14950,5 +14950,6 @@
       "relativePdfPath": "../usm-operations-2026-12/remediated_documents/usm_ops_211/02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf",
       "relativeSummaryJsonPath": "../usm-operations-2026-12/remediated_documents/usm_ops_211/03_VALIDATION_SUMMARY.json"
     }
-  ]
+  ],
+  "verapdfBatchCertificate": "./verapdf_batch_certificate.json"
 }

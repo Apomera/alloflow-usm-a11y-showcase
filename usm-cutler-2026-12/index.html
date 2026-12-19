@@ -92,6 +92,12 @@
     header.hero h1, header.hero p, .hero-kicker { color: #0b2545; }
     .doc-card, .notice, .kpi { break-inside: avoid; box-shadow: none; }
   }
+  .exec-audio { background: #eff6ff; border: 1px solid #93c5fd; border-left: 5px solid #005a8d; border-radius: 8px; padding: 14px 18px; margin-bottom: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .exec-audio-copy { flex: 1; min-width: min(100%, 260px); font-size: 0.91rem; color: #0b2545; }
+  .exec-audio audio { width: min(100%, 360px); max-width: 100%; height: 40px; }
+  .exec-transcript { flex-basis: 100%; margin-top: 2px; font-size: 0.86rem; color: #1e293b; border-top: 1px solid #bfdbfe; padding-top: 8px; }
+  .exec-transcript summary { cursor: pointer; font-weight: 700; color: #0b2545; }
+  .exec-transcript p { margin: 8px 0 0; line-height: 1.55; }
 </style>
 </head>
 <body>
@@ -102,6 +108,7 @@
       <a href="../usm-portfolio-2026-12/index.html">USM Executive Hub (350 Docs)</a>
       <a href="../usm-portfolio-2026-12/executive_analytics.html">Verification Brief &amp; Analytics</a>
       <a href="../usm-portfolio-2026-12/stem_math_index.html">Master STEM Catalog (68 Docs)</a>
+    <a href="../usm-portfolio-2026-12/all_documents_index.html">All 350 Docs Directory</a>
       <a href="../usm-aiir-2026-12/index.html">AIIR Lab &amp; CS/STEM (59 Docs)</a>
       <a href="../usm-cutler-2026-12/index.html" aria-current="page">Catherine Cutler Institute (80 Docs)</a>
       <a href="../usm-operations-2026-12/index.html">Public Operations &amp; Transfer (211 Docs)</a>
@@ -112,7 +119,7 @@
   <div class="inner">
     <p class="hero-kicker">Prepared for USM Catherine Cutler Institute &amp; Muskie School of Public Service &middot; Open-Source AGPL-3.0 Preview &middot; Dec 2026</p>
     <h1>AlloFlow Accessibility Preview: 80 USM Catherine Cutler Institute Documents</h1>
-    <p>Local-first PDF/UA-2 and WCAG 2.2 AA remediations of 80 publicly posted Catherine Cutler Institute documents (2,015 total source pages), covering <strong>100% (27/27) of publicly hosted PDFs</strong> discovered across the 97-page crawl of <code>usm.maine.edu/cutler/</code> plus 53 Maine Legislature, Maine Rural Health Research Center (MRHRC), and Flex Monitoring Team Cutler publications. Verified independently with local veraPDF 1.30.2 at <strong>190,449 &rarr; 0 failed PDF/UA-2 checks</strong> (<strong>7,022,311 checks passed</strong>), <strong>37 embedded MathML <code>/Formula /AF</code> streams</strong>, <strong>79 spotlight multi-format exports across 16 flagship docs (100% of Cutler math docs)</strong> (incl. <strong>5h 15m</strong> local Piper TTS across 15 players), <strong>0 axe-core violations</strong>, and <strong>0 fails across the 2-Stage Comprehensive QA &amp; Chromium Accessibility-Tree Speech Dry-Run</strong>.</p>
+    <p>Local-first PDF/UA-2 and WCAG 2.2 AA remediations of 80 publicly posted Catherine Cutler Institute documents (2,015 total source pages), covering <strong>100% (27/27) of publicly hosted PDFs</strong> discovered across the 97-page crawl of <code>usm.maine.edu/cutler/</code> plus 53 Maine Legislature, Maine Rural Health Research Center (MRHRC), and Flex Monitoring Team Cutler publications. Verified independently with local veraPDF 1.30.2 at <strong>190,449 &rarr; 0 failed PDF/UA-2 checks</strong> (<strong>7,022,316 checks passed</strong>), <strong>37 embedded MathML <code>/Formula /AF</code> streams</strong>, <strong>79 spotlight multi-format exports across 16 flagship docs (100% of Cutler math docs)</strong> (incl. <strong>5h 15m</strong> local Piper TTS across 15 players), <strong>0 axe-core violations</strong>, and <strong>0 fails across the 2-Stage Comprehensive QA &amp; Chromium Accessibility-Tree Speech Dry-Run</strong>.</p>
     <nav class="hero-actions" aria-label="Document category navigation">
       <a class="btn hero-btn" href="#policy-impact">1. Impact &amp; Legislative Policy (7)</a>
       <a class="btn hero-btn-ghost" href="#mds-manuals-forms">2. MDS Manuals &amp; Forms (9)</a>
@@ -129,10 +136,19 @@
     <strong>Honest Verification Scope &amp; Unsigned Review Policy:</strong> Every package was built from publicly posted USM Catherine Cutler Institute, Maine Legislature, and Maine Rural Health Research Center PDFs with zero private, client, or confidential data. Every deliverable arrives intentionally <strong>unsigned</strong> and held for human assistive-technology review. Automated checks (local veraPDF 1.30.2 PDF/UA-2, axe-core WCAG 2.2 AA, and 2-Stage Comprehensive QA + Chromium AXTree Speech Dry-Run) verify machine-checkable structure only and do not replace human review or constitute formal legal conformance certification. Honest scope notes: Doc 8 (263-page MDS-AH Training Manual), Doc 14 (149-page MDS-RCA &amp; MDS-ALS Training Manual), and long MRHRC/Flex working papers (<code>cutler_mrhrc_05..07</code>, <code>09..14</code>, <code>16</code>, <code>18</code>, <code>20</code>, <code>22</code>, <code>42</code>, and <code>43</code>) are clearly labeled as Structured Reference Editions with their complete original PDFs preserved alongside; 20-page scanned report <code>cutler_mrhrc_03</code> is visually transcribed in full.
   </div>
 
+  <section class="exec-audio" aria-label="Catherine Cutler Institute Showcase Audio Briefing">
+    <div class="exec-audio-copy"><strong>Listen: Catherine Cutler Institute Audio Briefing (1:36, 0.55 MiB)</strong><br>Narrated overview of all 80 Cutler, Maine Legislature &amp; MRHRC/Flex reports (190,449 &rarr; 0 PDF/UA-2 failures, 7,022,316 passed, 100% math docs bundled). Local Piper TTS <code>en_US-amy-medium</code>.</div>
+    <audio controls preload="none" aria-label="Catherine Cutler Institute Showcase Audio Briefing (1:36)" src="./00_SHOWCASE_AUDIO_BRIEF.mp3"></audio>
+    <details class="exec-transcript">
+      <summary>Read verbatim transcript (1:36, WCAG 1.2.1)</summary>
+      <p>Welcome to Showcase 2: the University of Southern Maine Catherine Cutler Institute, including the Maine Rural Health Research Center and Flex Monitoring Team reports. This showcase covers 80 publicly posted policy, health, and disability documents totaling 2,015 source pages, including 100 percent of public PDFs crawled from the Cutler Institute website plus 53 Maine Legislature, MRHRC, and Flex Monitoring Team reports, 12 of which are directly USM or MRHRC lead-authored. Across the collection, 190,449 baseline PDF/UA-2 failures were reduced to zero failed checks with 7,022,316 passed checks verified by local veraPDF 1.30.2. Highlights include the 51-page Maine Long-Term Services and Supports report, the Cutler Impact Report, MaineCare MDS manuals and electronic file specifications with over 1,488 documented fields, and 37 embedded MathML associated files covering 100 percent of math-bearing Cutler reports. Sixteen flagship documents include 79 multi-format spotlight exports and 5 hours 15 minutes of full-document local Piper TTS narration across 15 reports. Longer chartbooks exceeding 50 pages are explicitly disclosed as Structured Reference Editions alongside their original public PDFs, and all files remain unsigned pending human review.</p>
+    </details>
+  </section>
+
   <div class="kpi-row" role="region" aria-label="Independent verification highlights">
     <div class="kpi">
       <div class="kpi-val">190,449 &rarr; 0 Failed</div>
-      <div class="kpi-lbl">veraPDF PDF/UA-2 failures eliminated across all 80 documents (7,022,311 checks passed; 80/80 compliant)</div>
+      <div class="kpi-lbl">veraPDF PDF/UA-2 failures eliminated across all 80 documents (7,022,316 checks passed; 80/80 compliant)</div>
     </div>
     <div class="kpi">
       <div class="kpi-val">2,015 Source Pages</div>
@@ -195,7 +211,7 @@
         <div class="ba-strip">
           <div class="ba-before"><span>Original PDF (UA-2)</span><strong>179 failed (15 rules)</strong></div>
           <div class="ba-arrow" aria-hidden="true">&rarr;</div>
-          <div class="ba-after"><span>Clean-Rebuild PDF/UA-2</span><strong>0 failed (76,743 passed)</strong></div>
+          <div class="ba-after"><span>Clean-Rebuild PDF/UA-2</span><strong>0 failed (76,748 passed)</strong></div>
         </div>
         <p class="doc-summary">Complete 51-page legislative report rebuilt with a scoped 24-row Abbreviations table, accessible visual-chart summary region, descriptive link labels, linked telephone contacts, and all demographic and policy sections preserved.</p>
         <div class="alt-box">

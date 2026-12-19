@@ -41,9 +41,6 @@
   .sec-head h2 { margin: 0; color: #0b2545; font-size: 1.35rem; border-left: 5px solid #005a8d; padding-left: 12px; }
   .back-top { display: inline-flex; align-items: center; text-decoration: none; font-size: 0.8rem; font-weight: 700; color: #0b2545; background: #ffffff; border: 1px solid #94a3b8; border-radius: 6px; padding: 4px 10px; white-space: nowrap; }
   .back-top:hover { background: #eff6ff; border-color: #005a8d; text-decoration: underline; }
-  .exec-audio { background: #eff6ff; border: 1px solid #93c5fd; border-left: 5px solid #005a8d; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-  .exec-audio-copy { flex: 1; min-width: min(100%, 260px); font-size: 0.91rem; color: #0b2545; }
-  .exec-audio audio { width: min(100%, 380px); max-width: 100%; height: 40px; }
   .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; margin-bottom: 24px; }
   .kpi { background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #005a8d; border-radius: 8px; padding: 14px; }
   .kpi-val { font-size: 1.28rem; font-weight: 800; color: #0b2545; line-height: 1.2; margin-bottom: 3px; }
@@ -78,7 +75,14 @@
     .bar-row { grid-template-columns: 1fr; gap: 4px; }
     .bar-val { text-align: left; }
   }
+  .exec-audio { background: #eff6ff; border: 1px solid #93c5fd; border-left: 5px solid #005a8d; border-radius: 8px; padding: 14px 18px; margin-bottom: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .exec-audio-copy { flex: 1; min-width: min(100%, 260px); font-size: 0.91rem; color: #0b2545; }
+  .exec-audio audio { width: min(100%, 360px); max-width: 100%; height: 40px; }
+  .exec-transcript { flex-basis: 100%; margin-top: 2px; font-size: 0.86rem; color: #1e293b; border-top: 1px solid #bfdbfe; padding-top: 8px; }
+  .exec-transcript summary { cursor: pointer; font-weight: 700; color: #0b2545; }
+  .exec-transcript p { margin: 8px 0 0; line-height: 1.55; }
   @media print {
+    .exec-audio { display: none !important; }
     body { background: #ffffff; color: #000000; }
     .skip-link, nav.kit-bar, .hero-actions, .back-top { display: none !important; }
     header.hero { background: #ffffff; color: #0b2545; border-bottom: 3px solid #0b2545; padding: 10px 0; }
@@ -97,6 +101,7 @@
     <a href="./index.html">USM Executive Hub (350 Docs)</a>
     <a href="./executive_analytics.html" aria-current="page">Verification Brief &amp; Analytics</a>
     <a href="./stem_math_index.html">Master STEM Catalog (68 Docs)</a>
+    <a href="./all_documents_index.html">All 350 Docs Directory</a>
     <a href="../usm-aiir-2026-12/index.html">AIIR Lab &amp; CS/STEM (59 Docs)</a>
     <a href="../usm-cutler-2026-12/index.html">Catherine Cutler Institute (80 Docs)</a>
     <a href="../usm-operations-2026-12/index.html">Public Operations &amp; Transfer (211 Docs)</a>
@@ -107,30 +112,35 @@
   <div class="inner">
     <p class="hero-kicker">AlloFlow Open-Source (AGPL-3.0) &middot; Print-Ready Empirical Brief &middot; Dec 2026</p>
     <h1>USM Executive Verification Brief &amp; ISO 14289-2 Defect-Clause Analytics</h1>
-    <p>Empirical verification summary across <strong>350 publicly posted University of Southern Maine documents (6,276 source pages)</strong>: <strong>445,504 &rarr; 0 failed veraPDF PDF/UA-2 checks</strong> (<strong>17,798,703 passed</strong>), <strong>1,242 MathML <code>/Formula /AF</code> streams</strong>, <strong>1,259 exact SRE 4.1.5 Nemeth Braille blocks</strong>, and <strong>558 spotlight multi-format exports across 113 flagship documents</strong> (<strong>25h 53m</strong> local Piper TTS across 106 players). All packages remain intentionally unsigned and held for human assistive-technology review.</p>
+    <p>Empirical verification summary across <strong>350 publicly posted University of Southern Maine documents (6,276 source pages)</strong>: <strong>445,504 &rarr; 0 failed veraPDF PDF/UA-2 checks</strong> (<strong>17,799,917 passed</strong>), <strong>1,242 MathML <code>/Formula /AF</code> streams</strong>, <strong>1,259 exact SRE 4.1.5 Nemeth Braille blocks</strong>, and <strong>558 spotlight multi-format exports across 113 flagship documents</strong> (<strong>25h 53m</strong> local Piper TTS across 106 players). All packages remain intentionally unsigned and held for human assistive-technology review.</p>
     <nav class="hero-actions" aria-label="Brief section navigation">
       <a class="btn hero-btn" href="#clause-analytics">1. ISO 14289-2 Failure Clauses</a>
       <a class="btn hero-btn-ghost" href="#showcase-breakdown">2. Failures &amp; Coverage Bars</a>
-      <a class="btn hero-btn-ghost" href="#accessible-filenames">3. 10/10 -Accessible Audit</a>
+      <a class="btn hero-btn-ghost" href="#accessible-filenames">3. 11/11 -Accessible Audit</a>
       <a class="btn hero-btn-ghost" href="#signoff-checklist">4. Printable Review Sign-Off</a>
-      <a class="btn hero-btn-ghost" href="./usm_portfolio_audit_ledger.csv">CSV (191.9 KiB)</a>
+      <a class="btn hero-btn-ghost" href="./usm_portfolio_audit_ledger.csv">CSV (191.5 KiB)</a>
       <a class="btn hero-btn-ghost" href="./usm_portfolio_manifest.json">JSON (637.3 KiB)</a>
       <a class="btn hero-btn-ghost" href="./SHA256SUMS.txt">SHA-256 (108.3 KiB)</a>
+      <a class="btn hero-btn-ghost" href="./verapdf_batch_certificate.json">veraPDF 350 Cert</a>
     </nav>
   </div>
 </header>
 
 <main id="main-content">
-  <div class="exec-audio" role="region" aria-label="Narrated executive verification briefing">
-    <div class="exec-audio-copy"><strong>Listen: Executive Audio Briefing (3:30, 1.20 MiB)</strong><br>3.5-minute local Piper TTS overview of the verified 350-document portfolio and key empirical findings.</div>
-    <audio controls preload="none" aria-label="Executive audio briefing: USM verification brief and ISO 14289-2 analytics (3 minutes 30 seconds)" src="./00_EXECUTIVE_AUDIO_BRIEF.mp3"></audio>
-  </div>
+    <section class="exec-audio" aria-label="Executive Portfolio Audio Briefing">
+    <div class="exec-audio-copy"><strong>Listen: Executive Portfolio Audio Briefing (2:12, 0.76 MiB)</strong><br>Narrated summary of all 350 verified USM documents, 445,504 &rarr; 0 PDF/UA-2 failures, 17,799,917 passed checks, and the 11/11 <code>-Accessible</code> audit (local Piper TTS <code>en_US-amy-medium</code>).</div>
+    <audio controls preload="none" aria-label="Executive Portfolio Audio Briefing (2:12)" src="./00_EXECUTIVE_AUDIO_BRIEF.mp3"></audio>
+    <details class="exec-transcript">
+      <summary>Read verbatim transcript (2:12, WCAG 1.2.1)</summary>
+      <p>Welcome to the AlloFlow University of Southern Maine Accessibility Portfolio, an open-source AGPL version 3 preview prepared in December 2026 by Aaron Pomeranz, PsyD. This portfolio unites 350 publicly posted documents spanning 6,276 source pages across three primary showcases: Computer Science, Mathematics, the Dubyak Center, and the AIIR Lab with 59 documents; the Catherine Cutler Institute and Maine Rural Health Research Center with 80 documents; and Campus Operations, Academic Schools, Safety, Accreditation, and Maine Transfer Maps with 211 documents. Independent batch validation with local veraPDF 1.30.2 confirms that 445,504 baseline ISO 14289-2 PDF/UA-2 failures were reduced to zero failed checks across all 350 rebuilt PDFs, with more than 17.79 million passed checks, zero axe-core WCAG 2.2 AA violations, and zero failures across our two-stage quality audit and Chromium accessibility-tree speech dry-run. Notably, all 11 publicly posted source PDFs with accessible in their filename failed baseline PDF/UA-2 checks, totaling 416 failed checks reduced to zero. For STEM equity, 1,242 equations are embedded as local Temml MathML associated files with SRE 4.1.5 ClearSpeak speech and 1,259 Nemeth Braille blocks across all 68 math-bearing documents. Every single document ships alongside 558 spotlight companion exports across 113 flagship documents, including over 25 hours of full-document local Piper text-to-speech audio, plus a complete 350-document master directory and SHA-256 checksums. Please note that every deliverable remains intentionally unsigned and held for human assistive-technology review before release.</p>
+    </details>
+  </section>
 
   <div class="kpi-row" role="region" aria-label="Executive verification KPIs">
     <div class="kpi"><div class="kpi-val">6,276 Pages</div><div class="kpi-lbl">Verified public source pages across 350 USM, UMS, Cutler, MRHRC &amp; AIIR PDFs</div></div>
-    <div class="kpi"><div class="kpi-val">445,504 &rarr; 0</div><div class="kpi-lbl">veraPDF 1.30.2 PDF/UA-2 failures eliminated (17,798,703 passed)</div></div>
+    <div class="kpi"><div class="kpi-val">445,504 &rarr; 0</div><div class="kpi-lbl">veraPDF 1.30.2 PDF/UA-2 failures eliminated (17,799,917 passed)</div></div>
     <div class="kpi"><div class="kpi-val">1,259 Nemeth</div><div class="kpi-lbl">Exact SRE 4.1.5 Braille math blocks (0 fallbacks) &amp; 68/68 (100%) math docs bundled</div></div>
-    <div class="kpi"><div class="kpi-val">10 / 10 Failed</div><div class="kpi-lbl">Source PDFs named <code>-Accessible</code> failed baseline PDF/UA-2 (376 &rarr; 0 checks)</div></div>
+    <div class="kpi"><div class="kpi-val">11 / 11 Failed</div><div class="kpi-lbl">Source PDFs named <code>-Accessible</code> failed baseline PDF/UA-2 (416 &rarr; 0 checks)</div></div>
   </div>
 
   <section id="showcase-breakdown" aria-labelledby="breakdown-heading">
@@ -304,9 +314,9 @@
   </section>
 
   <section id="accessible-filenames" aria-labelledby="acc-heading">
-    <div class="sec-head"><h2 id="acc-heading">3. Empirical Finding: <code>-Accessible</code> Filenames vs. PDF/UA-2 (10/10 Failed &rarr; 0)</h2><a class="back-top" href="#top">Top<span class="sr-only"> (return to brief navigation)</span></a></div>
-    <p>Every publicly posted USM and UMS PDF in this corpus whose filename explicitly includes <code>accessible</code> or <code>Accessible</code> (10 of 10) failed machine-verifiable ISO 14289-2 (PDF/UA-2) baseline checks (<strong>416 total failures &rarr; 0</strong>). Older files may have been prepared against legacy PDF/UA-1 or desktop Acrobat checker heuristics rather than ISO 14289-2, illustrating why automated PDF/UA-2 verification plus human assistive-technology testing are essential before release.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Ten USM and UMS source PDFs labeled Accessible that failed baseline PDF/UA-2">
+    <div class="sec-head"><h2 id="acc-heading">3. Empirical Finding: <code>-Accessible</code> Filenames vs. PDF/UA-2 (11/11 Failed &rarr; 0)</h2><a class="back-top" href="#top">Top<span class="sr-only"> (return to brief navigation)</span></a></div>
+    <p>Every publicly posted USM and UMS PDF in this corpus whose filename explicitly includes <code>accessible</code> or <code>Accessible</code> (11 of 11) failed machine-verifiable ISO 14289-2 (PDF/UA-2) baseline checks (<strong>416 total failures &rarr; 0</strong>). Older files may have been prepared against legacy PDF/UA-1 or desktop Acrobat checker heuristics rather than ISO 14289-2, illustrating why automated PDF/UA-2 verification plus human assistive-technology testing are essential before release.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Eleven USM and UMS source PDFs labeled Accessible that failed baseline PDF/UA-2">
       <table>
         <caption>Source PDFs explicitly labeled accessible vs. baseline veraPDF 1.30.2 PDF/UA-2 results</caption>
         <thead>
@@ -331,7 +341,7 @@
             <td>USM Portland Campus Accessibility Map &amp; Building Directory (2024)</td>
             <td><code>Campus-Map-2024_Accessible_Portland.pdf</code></td>
             <td class="num">8 (3 rules)</td>
-            <td class="num">0 (38,764 passed)</td>
+            <td class="num">0 (38,774 passed)</td>
           </tr>
           <tr>
             <th scope="row"><code>usm_ops_07</code></th>
@@ -426,9 +436,11 @@
     <div class="panel">
       <p>Zero-JavaScript downloadable records normalized across all 34 historical validation JSON schemas with <code>0</code> blank URLs, <code>0</code> zero-page entries, <code>0</code> blank audio durations, and per-file SHA-256 digests:</p>
       <div class="hero-actions">
-        <a class="btn primary" href="./usm_portfolio_audit_ledger.csv">Audit Ledger CSV (191.9 KiB, 350 rows)</a>
+        <a class="btn primary" href="./usm_portfolio_audit_ledger.csv">Audit Ledger CSV (191.5 KiB, 350 rows)</a>
         <a class="btn" href="./usm_portfolio_manifest.json">Portfolio Manifest JSON (637.3 KiB, v1.1.0)</a>
         <a class="btn" href="./SHA256SUMS.txt">SHA256SUMS.txt (108.3 KiB, 700 hashes)</a>
+        <a class="btn" href="./verapdf_batch_certificate.json">veraPDF Batch Certificate JSON (350/350)</a>
+        <a class="btn" href="./all_documents_index.html">All 350 Docs Directory</a>
         <a class="btn" href="./index.html">Back to Executive Hub</a>
       </div>
     </div>

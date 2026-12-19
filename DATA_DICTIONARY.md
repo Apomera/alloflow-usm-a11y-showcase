@@ -4,9 +4,11 @@ This repository publishes machine-readable, tamper-evident verification records 
 
 ## Primary Files
 - `usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`: Flat RFC-4180 CSV ledger (350 data rows, 32 columns).
-- `usm-portfolio-2026-12/usm_portfolio_manifest.json`: Structured JSON manifest (`schemaVersion: "1.1.0"`) containing portfolio totals, per-showcase rollups, the 10-document `-Accessible` filename baseline audit, and all 350 document objects.
+- `usm-portfolio-2026-12/usm_portfolio_manifest.json`: Structured JSON manifest (`schemaVersion: "1.1.0"`) containing portfolio totals, per-showcase rollups, the 11-document `-Accessible` filename baseline audit (416 -> 0 failed checks, 308,954 passed), and all 350 document objects.
+- `usm-portfolio-2026-12/verapdf_batch_certificate.json`: Single-run fresh veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) verification certificate covering all 350 rebuilt PDFs (350/350 compliant, 0 failed checks, 604,450 passed rules, 17,799,917 passed checks).
+- `usm-portfolio-2026-12/all_documents_index.html`: Zero-JavaScript complete 350-document master directory with priority slices (`11 -Accessible`, `28 Structured Reference Editions`, `9 scanned/visual transcriptions`).
 - `usm-portfolio-2026-12/SHA256SUMS.txt`: Standard `sha256sum -c` manifest containing **700** SHA-256 digests (350 remediated PDF/UA-2 rebuilds + 350 primary accessible HTML files).
-- `usm-portfolio-2026-12/executive_analytics.html`: Print-ready zero-JavaScript brief with pure-CSS bar charts, top 12 logged ISO 14289-2 (PDF/UA-2) failure clauses, 10/10 `-Accessible` audit table, and printable human assistive-technology sign-off checklist.
+- `usm-portfolio-2026-12/executive_analytics.html`: Print-ready zero-JavaScript brief with pure-CSS bar charts, top 12 logged ISO 14289-2 (PDF/UA-2) failure clauses, 11/11 `-Accessible` audit table, and printable human assistive-technology sign-off checklist.
 
 ## CSV Column Definitions (`usm_portfolio_audit_ledger.csv`)
 
@@ -24,7 +26,7 @@ This repository publishes machine-readable, tamper-evident verification records 
 | `baselineFailedRules` | integer | Count of distinct PDF/UA-2 rules failed on the original PDF. |
 | `rebuildCompliant` | boolean | `true` if the unsigned AlloFlow PDF/UA-2 rebuild passed veraPDF 1.30.2 `--flavour ua2`. |
 | `rebuildFailedChecks` | integer | Failed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (0 across all 350 docs). |
-| `rebuildPassedChecks` | integer | Passed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (ground-truth synced; sum = 17,798,703). |
+| `rebuildPassedChecks` | integer | Passed PDF/UA-2 checks on `02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf` (ground-truth synced; sum = 17,799,917). |
 | `mathMlAfCount` | integer | Embedded ISO 14289-2 MathML `/Formula /AF` streams (sum = 1,242). |
 | `htmlMathCount` | integer | Inline `<math>` elements in the primary accessible HTML (sum = 1,242). |
 | `nemethBlocks` | integer | Nemeth Braille math expressions (`_% ... _:`) verified in the `.brf` file (sum = 1,259; includes 17 companion expressions). |
@@ -66,4 +68,5 @@ verapdf --flavour ua2 --format json usm-aiir-2026-12/remediated_documents/mansou
 ## Audio Excerpts vs. Full-Document Narrations
 - **106 full-document narrations** use the filename `10_FULL_AUDIO_PIPER_TTS.mp3` (local Piper TTS `en_US-amy-medium`, 22,050 Hz mono MP3).
 - **4 executive audio summary excerpts** (`mansouri_amr_survey`, `mansouri_arqmath2_2021`, `mansouri_arqmath3_2022`, `mansouri_mir_monograph`) use the filename `10_AUDIO_SUMMARY_EXCERPT_PIPER_TTS.mp3` because full-length audio for those long monographs exceeds 22 MiB even at 32 kbps mono (Cloudflare Pages enforces a 25 MiB per-file limit).
-- **1 portfolio executive audio briefing** lives at `usm-portfolio-2026-12/00_EXECUTIVE_AUDIO_BRIEF.mp3`.
+- **1 portfolio executive audio briefing** lives at `usm-portfolio-2026-12/00_EXECUTIVE_AUDIO_BRIEF.mp3` (with verbatim WCAG 1.2.1 `<details>` transcript).
+- **3 per-showcase audio briefings** live at `usm-aiir-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3`, `usm-cutler-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3`, and `usm-operations-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3` (each with verbatim WCAG 1.2.1 `<details>` transcript).
