@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-19T13:29:25.260Z",
+  "generatedAt": "2026-12-19T14:09:32.897Z",
   "generator": "AlloFlow USM Portfolio Verification Ledger (AGPL-3.0)",
   "disclaimer": "All PDF/UA-2 rebuilds are unsigned working drafts held for human assistive-technology review. Machine checks verify machine-checkable structure only and do not constitute formal legal conformance certification.",
   "integrityNotes": {
@@ -9,7 +9,7 @@
     "zeroPagesCount": 0,
     "emptySourceUrlCount": 0,
     "emptyAudioDurationCount": 0,
-    "mathDocsMissingFullSpotlightCount": 5
+    "mathDocsMissingFullSpotlightCount": 4
   },
   "totals": {
     "documents": 350,
@@ -20,13 +20,13 @@
     "mathMlAfCount": 1242,
     "htmlMathCount": 1242,
     "nemethBlocks": 1259,
-    "spotlightFiles": 557,
+    "spotlightFiles": 558,
     "spotlightDocs": 113,
     "mathDocsCount": 68,
     "mathDocsWithSpotlightCount": 68,
-    "audioPlayers": 105,
-    "totalAudioDurationSec": 89780,
-    "totalAudioDuration": "24:56:20",
+    "audioPlayers": 106,
+    "totalAudioDurationSec": 93186,
+    "totalAudioDuration": "25:53:06",
     "filenameClaimsAccessibleCount": 11,
     "filenameClaimsAccessibleFailedUa2Count": 11,
     "filenameClaimsAccessibleFailedSum": 416,
@@ -40,11 +40,11 @@
         "mathMlAfCount": 1184,
         "htmlMathCount": 1184,
         "nemethBlocks": 1201,
-        "spotlightFiles": 290,
+        "spotlightFiles": 291,
         "spotlightDocs": 59,
-        "audioPlayers": 54,
-        "audioDurationSec": 50015,
-        "audioDuration": "13:53:35"
+        "audioPlayers": 55,
+        "audioDurationSec": 53421,
+        "audioDuration": "14:50:21"
       },
       "usm-cutler-2026-12": {
         "documents": 80,
@@ -226,15 +226,15 @@
       "overflow320Px": 0,
       "stage1Fails": 0,
       "stage2Fails": 0,
-      "spotlightCount": 4,
+      "spotlightCount": 5,
       "hasDocx": true,
       "hasEpub": true,
       "hasMd": true,
       "hasBrf": true,
       "brfFile": "09_NEMETH_BRAILLE_DRAFT.brf",
-      "hasAudio": false,
-      "audioDurationSec": 0,
-      "audioDuration": "",
+      "hasAudio": true,
+      "audioDurationSec": 3406,
+      "audioDuration": "56:46",
       "disclosures": [
         "unsigned_held_for_human_review"
       ],
@@ -533,7 +533,7 @@
         "unsigned_held_for_human_review"
       ],
       "pdfSha256": "bc41a89a22a29d32928b2b16d0d836b5ce02e4b44cc3e5c161a185cc080a2c72",
-      "htmlSha256": "f154e41b5eaf6874f612a04ae4a676ee29b5f96f6e0d65b9ea457edf0c211e68",
+      "htmlSha256": "65abe197072744bce385374bab394943a2531abec3a2810d0ac7c753c619f126",
       "relativeHtmlPath": "../usm-aiir-2026-12/remediated_documents/mansouri_mir_monograph/03_ACCESSIBLE_WEB_VERSION.html",
       "relativePdfPath": "../usm-aiir-2026-12/remediated_documents/mansouri_mir_monograph/02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf",
       "relativeSummaryJsonPath": "../usm-aiir-2026-12/remediated_documents/mansouri_mir_monograph/03_VALIDATION_SUMMARY.json"
@@ -13161,7 +13161,7 @@
         "unsigned_held_for_human_review"
       ],
       "pdfSha256": "e28b94f3788e41219675dfe81a77514e381ee989286ef8541a877cd16eb2edfd",
-      "htmlSha256": "59a79c726f900a85dc861c794396ddf8d52b311b63fd8ff2b7d0384b79ffe6cc",
+      "htmlSha256": "173b30ba339b7b7efa757bc43d1998bccaa682c12f14b50a77f24b799a0543a1",
       "relativeHtmlPath": "../usm-operations-2026-12/remediated_documents/usm_ops_169/01_ACCESSIBLE_HTML_PREFERRED.html",
       "relativePdfPath": "../usm-operations-2026-12/remediated_documents/usm_ops_169/02_TAGGED_PDF_UA2_HELD_FOR_REVIEW.pdf",
       "relativeSummaryJsonPath": "../usm-operations-2026-12/remediated_documents/usm_ops_169/03_VALIDATION_SUMMARY.json"
