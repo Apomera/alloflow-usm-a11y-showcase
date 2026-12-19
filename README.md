@@ -18,15 +18,17 @@ Standalone static Cloudflare Pages deployment of **358 independently verified 0-
 - Single-run veraPDF 1.30.2 batch certificate (358/358 compliant, 0 failed, **23,071,445 passed**, **618,266 rules passed**): `/usm-portfolio-2026-12/verapdf_batch_certificate.json`
 - Audit ledger CSV (358 rows, 196.7 KiB, includes `pdfSha256` and `htmlSha256`): `/usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`
 - Portfolio manifest JSON (358 docs, 652.0 KiB, normalized across all 34 historical schemas): `/usm-portfolio-2026-12/usm_portfolio_manifest.json`
+- Structural integrity verification report (`118/118` DOCX, `118/118` EPUB, `119/119` MP3 `28h 46m` / `578.4 MiB`, `358/358` clean HTML, `716/716` SHA-256): `/usm-portfolio-2026-12/integrity_verification_report.json`
 - Standard `sha256sum -c` manifest (716 hashes, 110.8 KiB, **716/716 verified**): `/usm-portfolio-2026-12/SHA256SUMS.txt`
 - Narrated Executive Audio Briefing (2:13, 0.76 MiB, with verbatim WCAG 1.2.1 transcript): `/usm-portfolio-2026-12/00_EXECUTIVE_AUDIO_BRIEF.mp3`
 
-### Structural Integrity Checks Verified (Waves 16-20)
+### Structural Integrity Checks Verified (Waves 16-22)
 - **veraPDF 1.30.2 PDF/UA-2 (fresh batch certificate, Waves 18 & 20):** **358/358** compliant, **0** failed checks, **0** failed rules, **23,071,445** passed checks, **618,266** passed rules (0 count drift across all 358 docs)
 - `-Accessible` filename baseline audit: **11/11** failed baseline ISO 14289-2 (**416 -> 0** failed checks, **308,954** passed after clean rebuild, incl. `usm_ops_53`)
+- `HTML`: **358/358** clean primary accessible HTMLs (`0` BOM, `0` em-dash, `0` `<script>`)
 - `DOCX`: **118/118** valid ZIP CRC + `[Content_Types].xml` + well-formed `word/document.xml`
 - `EPUB`: **118/118** valid ZIP CRC + `application/epub+zip` mimetype + well-formed `META-INF/container.xml`
-- `MP3`: **119/119** `ffprobe`-verified mono 22,050 Hz streams (111 full-doc + 4 excerpts + 4 narrated executive/showcase briefings, all `< 22 MiB`)
+- `MP3`: **119/119** `ffprobe`-verified mono 22,050 Hz streams (111 full-doc + 4 excerpts + 4 narrated executive/showcase briefings; **28h 46m**, **578.4 MiB**, all `< 22 MiB`)
 - `SHA256SUMS.txt`: **716/716** exact disk SHA-256 matches
 - All 9 showcase views: `0` desktop & `0` 320 px `axe-core` WCAG 2.2 AA violations, `0 px` horizontal overflow at 320 px, `0` `<script>` tags, `0` em-dashes, local-first engine disclosures throughout
 

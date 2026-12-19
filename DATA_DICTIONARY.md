@@ -8,6 +8,7 @@ This repository publishes machine-readable, tamper-evident verification records 
 - `usm-portfolio-2026-12/USM_Portfolio_Executive_Summary.pdf`: Two-page tagged PDF/UA-2 executive summary for email attachment (veraPDF 1.30.2: compliant, 0 failed checks, 24,077 passed checks).
 - `usm-portfolio-2026-12/verapdf_batch_certificate.json`: Single-run fresh veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) verification certificate covering all 358 rebuilt PDFs (358/358 compliant, 0 failed checks, 618,266 passed rules, 23,070,899 passed checks).
 - `usm-portfolio-2026-12/all_documents_index.html`: Zero-JavaScript complete 358-document master directory with priority slices (`11 -Accessible`, `31 Structured Reference Editions`, `9 scanned/visual transcriptions`).
+- `usm-portfolio-2026-12/integrity_verification_report.json`: Automated structural integrity report verifying `118/118` DOCX, `118/118` EPUB, `119/119` MP3 (`28h 46m`, `578.4 MiB`), `358/358` clean primary HTML files, and `716/716` SHA-256 digests.
 - `usm-portfolio-2026-12/SHA256SUMS.txt`: Standard `sha256sum -c` manifest containing **716** SHA-256 digests (358 remediated PDF/UA-2 rebuilds + 358 primary accessible HTML files).
 - `usm-portfolio-2026-12/executive_analytics.html`: Print-ready zero-JavaScript brief with pure-CSS bar charts, top 12 logged ISO 14289-2 (PDF/UA-2) failure clauses, 11/11 `-Accessible` audit table, and printable human assistive-technology sign-off checklist.
 
@@ -67,7 +68,7 @@ verapdf --flavour ua2 --format json usm-aiir-2026-12/remediated_documents/mansou
 ```
 
 ## Audio Excerpts vs. Full-Document Narrations
-- **106 full-document narrations** use the filename `10_FULL_AUDIO_PIPER_TTS.mp3` (local Piper TTS `en_US-amy-medium`, 22,050 Hz mono MP3).
+- **111 full-document narrations** use the filename `10_FULL_AUDIO_PIPER_TTS.mp3` (local Piper TTS `en_US-amy-medium`, 22,050 Hz mono MP3).
 - **4 executive audio summary excerpts** (`mansouri_amr_survey`, `mansouri_arqmath2_2021`, `mansouri_arqmath3_2022`, `mansouri_mir_monograph`) use the filename `10_AUDIO_SUMMARY_EXCERPT_PIPER_TTS.mp3` because full-length audio for those long monographs exceeds 22 MiB even at 32 kbps mono (Cloudflare Pages enforces a 25 MiB per-file limit).
 - **1 portfolio executive audio briefing** lives at `usm-portfolio-2026-12/00_EXECUTIVE_AUDIO_BRIEF.mp3` (with verbatim WCAG 1.2.1 `<details>` transcript).
 - **3 per-showcase audio briefings** live at `usm-aiir-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3`, `usm-cutler-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3`, and `usm-operations-2026-12/00_SHOWCASE_AUDIO_BRIEF.mp3` (each with verbatim WCAG 1.2.1 `<details>` transcript).
