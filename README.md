@@ -14,6 +14,7 @@ Standalone static Cloudflare Pages deployment of **350 independently verified 0-
 ### Open-Science Documentation & Tamper-Evident Artifacts (v1.1.0, Zero Drift)
 - Data dictionary & verification guide: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md)
 - GitHub-native citation metadata: [CITATION.cff](./CITATION.cff)
+- Attachable 2-page Executive Summary (PDF/UA-2, veraPDF 1.30.2: 0 failed, 24,077 passed checks): `/usm-portfolio-2026-12/USM_Portfolio_Executive_Summary.pdf`
 - Single-run veraPDF 1.30.2 batch certificate (350/350 compliant, 0 failed, **17,799,917 passed**, **604,450 rules passed**): `/usm-portfolio-2026-12/verapdf_batch_certificate.json`
 - Audit ledger CSV (350 rows, 191.5 KiB, includes `pdfSha256` and `htmlSha256`): `/usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`
 - Portfolio manifest JSON (350 docs, 637.3 KiB, normalized across all 34 historical schemas): `/usm-portfolio-2026-12/usm_portfolio_manifest.json`

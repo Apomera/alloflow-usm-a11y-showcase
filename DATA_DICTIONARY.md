@@ -5,6 +5,7 @@ This repository publishes machine-readable, tamper-evident verification records 
 ## Primary Files
 - `usm-portfolio-2026-12/usm_portfolio_audit_ledger.csv`: Flat RFC-4180 CSV ledger (350 data rows, 32 columns).
 - `usm-portfolio-2026-12/usm_portfolio_manifest.json`: Structured JSON manifest (`schemaVersion: "1.1.0"`) containing portfolio totals, per-showcase rollups, the 11-document `-Accessible` filename baseline audit (416 -> 0 failed checks, 308,954 passed), and all 350 document objects.
+- `usm-portfolio-2026-12/USM_Portfolio_Executive_Summary.pdf`: Two-page tagged PDF/UA-2 executive summary for email attachment (veraPDF 1.30.2: compliant, 0 failed checks, 24,077 passed checks).
 - `usm-portfolio-2026-12/verapdf_batch_certificate.json`: Single-run fresh veraPDF 1.30.2 ISO 14289-2 (PDF/UA-2) verification certificate covering all 350 rebuilt PDFs (350/350 compliant, 0 failed checks, 604,450 passed rules, 17,799,917 passed checks).
 - `usm-portfolio-2026-12/all_documents_index.html`: Zero-JavaScript complete 350-document master directory with priority slices (`11 -Accessible`, `28 Structured Reference Editions`, `9 scanned/visual transcriptions`).
 - `usm-portfolio-2026-12/SHA256SUMS.txt`: Standard `sha256sum -c` manifest containing **700** SHA-256 digests (350 remediated PDF/UA-2 rebuilds + 350 primary accessible HTML files).
