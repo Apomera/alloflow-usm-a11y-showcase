@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T16:17:55.616Z",
+  "generatedAt": "2026-12-19T16:51:24.724Z",
   "verapdfVersion": "1.30.2",
   "verapdfBuildDate": 1780497780000,
   "profile": "ISO 14289-2 (PDF/UA-2) via --flavour ua2",
@@ -14,10 +14,10 @@
     "nonCompliantDocuments": 0,
     "totalFailedChecks": 0,
     "totalFailedRules": 0,
-    "totalPassedChecks": 23070899,
+    "totalPassedChecks": 23071445,
     "totalPassedRules": 618266,
     "manifestDriftedDocuments": 0,
-    "manifestPassedChecksSum": 23070899,
+    "manifestPassedChecksSum": 23071445,
     "netDeltaVsManifest": 0
   },
   "byShowcase": {
@@ -34,7 +34,7 @@
       "documents": 88,
       "compliant": 88,
       "failedChecks": 0,
-      "passedChecks": 12293298,
+      "passedChecks": 12293844,
       "passedRules": 151976,
       "manifestDeltaSum": 0,
       "driftedDocs": 0
@@ -3252,27 +3252,27 @@
       "id": "cutler_mrhrc_54",
       "compliant": true,
       "failedChecks": 0,
-      "passedChecks": 1671844,
+      "passedChecks": 1672026,
       "passedRules": 1727,
-      "pdfSha256": "d0cdf25f5b2be1bb8ac71c50051bb292d26720e63d41ce9c8815c5a67d3198a3"
+      "pdfSha256": "ed6b47bdb72f78372bb11a05d6416ed16d1f5b1794a84c8dc9af7cf1b2dba9e6"
     },
     {
       "showcase": "usm-cutler-2026-12",
       "id": "cutler_mrhrc_55",
       "compliant": true,
       "failedChecks": 0,
-      "passedChecks": 1670500,
+      "passedChecks": 1670682,
       "passedRules": 1727,
-      "pdfSha256": "842bcf72cdeb5fe2e1d309554baeca9bff5aeb813d71be085b3bf28f36e1c78b"
+      "pdfSha256": "6b7cda32bc9ea460dfbbc9cc4aed8bbd86593c43edaa4818476b0765dffb033d"
     },
     {
       "showcase": "usm-cutler-2026-12",
       "id": "cutler_mrhrc_56",
       "compliant": true,
       "failedChecks": 0,
-      "passedChecks": 1676038,
+      "passedChecks": 1676220,
       "passedRules": 1727,
-      "pdfSha256": "c80c786a3a14d30a4bb3daae61dad6f3c00367c6ef279b885859bf9134427f32"
+      "pdfSha256": "2def93dc568774821c1718420a28408db73df5edc8fa604480e57f86fd9e1fb0"
     }
   ]
 }

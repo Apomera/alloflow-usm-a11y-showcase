@@ -39,15 +39,15 @@
     "passedChecks": 47059
   },
   "remediated": {
-    "htmlBytes": 511271,
-    "pdfBytes": 6011584,
+    "htmlBytes": 511352,
+    "pdfBytes": 6015148,
     "mathMlAfCount": 0,
     "verapdf": {
       "compliant": true,
       "failedRules": 0,
       "failedChecks": 0,
       "passedRules": 1727,
-      "passedChecks": 1671844,
+      "passedChecks": 1672026,
       "ruleSummaries": []
     },
     "axe": {
