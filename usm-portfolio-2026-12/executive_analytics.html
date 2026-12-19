@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src data:; object-src 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src data:; media-src 'self'; object-src 'none';">
 <title>Executive Verification Brief &amp; ISO 14289-2 Defect-Clause Analytics (350 USM Documents)</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
@@ -41,6 +41,9 @@
   .sec-head h2 { margin: 0; color: #0b2545; font-size: 1.35rem; border-left: 5px solid #005a8d; padding-left: 12px; }
   .back-top { display: inline-flex; align-items: center; text-decoration: none; font-size: 0.8rem; font-weight: 700; color: #0b2545; background: #ffffff; border: 1px solid #94a3b8; border-radius: 6px; padding: 4px 10px; white-space: nowrap; }
   .back-top:hover { background: #eff6ff; border-color: #005a8d; text-decoration: underline; }
+  .exec-audio { background: #eff6ff; border: 1px solid #93c5fd; border-left: 5px solid #005a8d; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .exec-audio-copy { flex: 1; min-width: min(100%, 260px); font-size: 0.91rem; color: #0b2545; }
+  .exec-audio audio { width: min(100%, 380px); max-width: 100%; height: 40px; }
   .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; margin-bottom: 24px; }
   .kpi { background: #ffffff; border: 1px solid #cbd5e1; border-top: 4px solid #005a8d; border-radius: 8px; padding: 14px; }
   .kpi-val { font-size: 1.28rem; font-weight: 800; color: #0b2545; line-height: 1.2; margin-bottom: 3px; }
@@ -117,6 +120,11 @@
 </header>
 
 <main id="main-content">
+  <div class="exec-audio" role="region" aria-label="Narrated executive verification briefing">
+    <div class="exec-audio-copy"><strong>Listen: Executive Audio Briefing (3:30, 1.20 MiB)</strong><br>3.5-minute local Piper TTS overview of the verified 350-document portfolio and key empirical findings.</div>
+    <audio controls preload="none" aria-label="Executive audio briefing: USM verification brief and ISO 14289-2 analytics (3 minutes 30 seconds)" src="./00_EXECUTIVE_AUDIO_BRIEF.mp3"></audio>
+  </div>
+
   <div class="kpi-row" role="region" aria-label="Executive verification KPIs">
     <div class="kpi"><div class="kpi-val">6,276 Pages</div><div class="kpi-lbl">Verified public source pages across 350 USM, UMS, Cutler, MRHRC &amp; AIIR PDFs</div></div>
     <div class="kpi"><div class="kpi-val">445,504 &rarr; 0</div><div class="kpi-lbl">veraPDF 1.30.2 PDF/UA-2 failures eliminated (17,798,703 passed)</div></div>

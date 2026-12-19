@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "University of Southern Maine (USM) Accessibility Remediation Portfolio"
+message: "If you reference this portfolio, its ISO 14289-2 (PDF/UA-2) clause telemetry, or the 10/10 '-Accessible' filename baseline audit, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: Pomeranz
+    given-names: Aaron
+    name-suffix: "PsyD"
+repository-code: "https://github.com/Apomera/AlloFlow"
+url: "https://github.com/Apomera/alloflow-usm-a11y-showcase"
+license: AGPL-3.0-or-later
+version: "1.1.0"
+date-released: "2026-12-19"
+keywords:
+  - accessibility
+  - ada-title-ii
+  - pdf-ua-2
+  - iso-14289-2
+  - wcag-2-2
+  - mathml
+  - nemeth-braille
+  - verapdf
+  - higher-education
+  - university-of-southern-maine
+abstract: >-
+  Open-source static portfolio of 350 independently verified 0-failure ISO 14289-2
+  (PDF/UA-2) and WCAG 2.2 AA HTML working drafts across 6,276 publicly posted
+  University of Southern Maine, University of Maine System, Catherine Cutler
+  Institute / MRHRC, Flex Monitoring Team, and AIIR Lab documents (445,504 -> 0
+  failed veraPDF 1.30.2 checks; 17,798,703 passed; 1,242 MathML /Formula /AF
+  streams; 558 spotlight exports including 1,259 exact SRE 4.1.5 Nemeth Braille
+  blocks and 106 full-document local Piper TTS narrations). Includes an empirical
+  10/10 '-Accessible' filename baseline audit, top ISO 14289-2 defect-clause
+  analytics, tamper-evident v1.1.0 CSV/JSON ledgers, and SHA256SUMS.txt. All
+  files remain unsigned working drafts held for human assistive-technology review.
